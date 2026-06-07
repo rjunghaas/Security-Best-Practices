@@ -1,0 +1,10 @@
+# docker build -f ./Dockerfile_db .
+# docker run -d --name postgres-docker -p 5432:5432 <image_id>
+
+FROM postgres:13.2
+
+ENV POSTGRES_PASSWORD mypass
+
+COPY ./postgres_init.sql /docker-entrypoint-initdb.d
+
+EXPOSE 5432

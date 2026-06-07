@@ -1,0 +1,11 @@
+# Credentials — never commit these
+api/vars.js
+.env
+
+# Dependencies
+node_modules/
+football-app/node_modules/
+
+# Self-signed certificate
+api/security/key.pem
+api/security/cert.pem
